@@ -1,0 +1,4 @@
+﻿  main.cpp
+D:\source\OpenGLApp\OpenGLApp\main.cpp(80,24): warning C4267: 'initializing': conversion from 'size_t' to 'unsigned int', possible loss of data
+D:\source\OpenGLApp\OpenGLApp\main.cpp(202,15): warning C4244: 'initializing': conversion from 'double' to 'GLfloat', possible loss of data
+  OpenGLApp.vcxproj -> D:\source\OpenGLApp\x64\Debug\OpenGLApp.exe
